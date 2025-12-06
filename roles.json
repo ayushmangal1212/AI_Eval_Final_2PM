@@ -1,0 +1,59 @@
+{
+  "roles": {
+    "Database Administrator": {
+      "skills": [
+        "PostgreSQL / MySQL",
+        "Backup & Recovery",
+        "Replication / HA",
+        "Performance Tuning",
+        "Security",
+        "Monitoring"
+      ],
+      "default_attempts": 3
+    },
+    "Frontend Developer": {
+      "skills": [
+        "HTML / CSS / JS",
+        "React / Angular / Vue",
+        "State Management",
+        "Accessibility",
+        "Responsive Design",
+        "Testing (Jest)"
+      ],
+      "default_attempts": 3
+    },
+    "DevOps Engineer": {
+      "skills": [
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "Terraform / IaC",
+        "Monitoring / Logging",
+        "Linux / Scripting"
+      ],
+      "default_attempts": 3
+    },
+    "Data Engineer": {
+      "skills": [
+        "Python / Scala",
+        "ETL / Data Pipelines",
+        "Spark",
+        "Airflow",
+        "Data Modeling",
+        "SQL"
+      ],
+      "default_attempts": 3
+    },
+    "Python Developer": {
+      "skills": [
+        "Core Python",
+        "Flask / Django",
+        "Async IO",
+        "Testing (pytest)",
+        "APIs",
+        "Data Structures"
+      ],
+      "default_attempts": 3
+    }
+  }
+}

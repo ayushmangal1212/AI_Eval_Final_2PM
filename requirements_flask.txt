@@ -1,0 +1,8 @@
+Flask
+python-dotenv
+langchain-openai
+langchain-core
+httpx
+PyPDF2
+python-docx
+openai
